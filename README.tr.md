@@ -33,7 +33,25 @@
 
 #### Teknoloji Yığını
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,flutter,react,nodejs,linux,aws,azure,git&theme=dark" alt="Teknoloji Yığını" />
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=60a5fa)
+![STM32](https://img.shields.io/badge/STM32-18181b?style=flat-square&logo=stmicroelectronics&logoColor=60a5fa)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-18181b?style=flat-square&logo=espressif&logoColor=60a5fa)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-18181b?style=flat-square)
+![CAN Bus 2.0B](https://img.shields.io/badge/CAN_Bus_2.0B-18181b?style=flat-square)
+![Gömülü Linux](https://img.shields.io/badge/G%C3%B6m%C3%BCl%C3%BC_Linux-18181b?style=flat-square&logo=linux&logoColor=60a5fa)
+
+![AWS IoT Core](https://img.shields.io/badge/AWS_IoT_Core-18181b?style=flat-square&logo=amazonaws&logoColor=f59e0b)
+![Azure IoT Hub](https://img.shields.io/badge/Azure_IoT_Hub-18181b?style=flat-square&logo=microsoftazure&logoColor=60a5fa)
+![MQTT](https://img.shields.io/badge/MQTT-18181b?style=flat-square&logo=eclipsemosquitto&logoColor=22c55e)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=22c55e)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda_%2F_DynamoDB-18181b?style=flat-square&logo=awslambda&logoColor=f59e0b)
+
+![Flutter](https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=60a5fa)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=60a5fa)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=60a5fa)
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=f59e0b)
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=22c55e)
+![SQLite](https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=60a5fa)
 
 <br/><br/>
 
