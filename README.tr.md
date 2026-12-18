@@ -7,40 +7,25 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=Mikrodenetleyicilerden%20Buluta&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=Sahaya%20Haz%C4%B1r%20Sistemleri%20Donan%C4%B1mdan%20Buluta&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
 
 <a href="https://altayataman.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Mekatronik+M%C3%BChendisi+(YT%C3%9C+'25);Bare-Metal+%26+RTOS+Firmware+(STM32+%2F+ESP32+%2F+CAN);Yerel+%C3%96ncelikli+Sistemler+%26+Yapay+Zeka+Ara%C3%A7lar%C4%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisi+%E2%80%94+IoT%2C+G%C3%B6m%C3%BCl%C3%BC+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+G%C3%B6m%C3%BCl%C3%BC+Linux" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![Portföy](https://img.shields.io/badge/Portf%C3%B6y-altayataman.github.io-18181b?style=flat-square&logo=safari&logoColor=white)](https://altayataman.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ismailaltayataman)
-![Konum](https://img.shields.io/badge/%C4%B0stanbul-T%C3%BCrkiye-18181b?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailaltayataman/?locale=tr-TR)
+![Konum](https://img.shields.io/badge/%C4%B0stanbul%2C%20T%C3%BCrkiye-18181b?style=flat-square)
 
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Gömülü Sistemler &amp; Donanım</strong><br/><br/>
-      • <code>C/C++</code> · <code>STM32</code> · <code>ESP32</code> · <code>CAN Bus</code><br/>
-      • Bare-metal &amp; RTOS firmware · <code>Embedded Linux</code><br/>
-      • Telemetri: <code>MQTT</code> · <code>AWS IoT</code> · <code>Azure IoT</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Yerel Öncelikli &amp; Yapay Zeka Sistemleri</strong><br/><br/>
-      • Sahaya yönelik LLM &amp; otonom ajan araçları<br/>
-      • Bulutsuz Windows masaüstü &amp; WebRTC çözümleri<br/>
-      • <code>TypeScript</code> &amp; <code>Python</code> ile full-stack uygulamalar
-    </td>
-  </tr>
-</table>
-
-> **Deneyim:** **Yıldız Roket Takımı** Aviyonik ve Operasyon Lideri (IREC & Teknofest) · **Baykar**, **DeltaV Uzay** ve **TÜBİTAK SAGE** savunma/havacılık stajları.
+<div align="center">
+  <img width="100%" src="./assets/bento-tr.svg" alt="Yetenekler ve Deneyim" />
+</div>
 
 <br/>
 
@@ -48,7 +33,7 @@
 
 #### Teknoloji Yığını
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,nodejs,linux,aws,azure,docker,git&theme=dark" alt="Teknoloji Yığını" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,flutter,react,nodejs,linux,aws,azure,git&theme=dark" alt="Teknoloji Yığını" />
 
 <br/><br/>
 

@@ -1,53 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="286" viewBox="0 0 840 286" fill="none">
   <defs>
     <style>
       .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; fill: #8b949e; }
-      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #f0f6fc; }
-      .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #c9d1d9; }
-      .muted { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #8b949e; }
-      .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #c9d1d9; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 600; fill: #f0f6fc; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.8px; fill: #c9d1d9; }
+      .muted { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.3px; fill: #8b949e; }
+      .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #c9d1d9; }
       .org { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #f0f6fc; }
     </style>
   </defs>
 
-  <!-- Left Card: Embedded & Hardware -->
-  <rect x="0.5" y="0.5" width="409" height="175" rx="8" fill="#161b22" stroke="#30363d"/>
-  <circle cx="24" cy="26" r="4" fill="#3b82f6"/>
-  <text x="36" y="30" class="label">EMBEDDED &amp; HARDWARE</text>
-  <text x="20" y="60" class="title">Bare-Metal, RTOS &amp; Edge Telemetry</text>
-  <text x="20" y="86" class="body">• C/C++, STM32, ESP32, CAN Bus firmware</text>
-  <text x="20" y="108" class="body">• Embedded Linux &amp; real-time sensor pipelines</text>
-  <text x="20" y="130" class="body">• Cloud telemetry via MQTT, AWS IoT &amp; Azure IoT</text>
-  <rect x="20" y="144" width="60" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="50" y="158" text-anchor="middle" class="pill">STM32</text>
-  <rect x="88" y="144" width="56" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="116" y="158" text-anchor="middle" class="pill">RTOS</text>
-  <rect x="152" y="144" width="70" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="187" y="158" text-anchor="middle" class="pill">CAN Bus</text>
-  <rect x="230" y="144" width="56" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="258" y="158" text-anchor="middle" class="pill">MQTT</text>
+  <!-- Left Card: Embedded & IoT Engineering -->
+  <rect x="0.5" y="0.5" width="409" height="178" rx="8" fill="#161b22" stroke="#30363d"/>
+  <circle cx="24" cy="25" r="4" fill="#3b82f6"/>
+  <text x="36" y="29" class="label">EMBEDDED &amp; IOT SYSTEMS</text>
+  <text x="20" y="58" class="title">From Silicon to Cloud Telemetry</text>
+  <text x="20" y="84" class="body">• C/C++ cellular firmware &amp; fail-safe OTA pipelines</text>
+  <text x="20" y="106" class="body">• Multi-node CAN Bus 2.0B, STM32, ESP-IDF, FreeRTOS</text>
+  <text x="20" y="128" class="body">• AWS IoT Core, Azure IoT Hub &amp; Embedded Linux HMI</text>
+  <rect x="20" y="144" width="70" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="55" y="158" text-anchor="middle" class="pill">CAN 2.0B</text>
+  <rect x="98" y="144" width="66" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="131" y="158" text-anchor="middle" class="pill">FreeRTOS</text>
+  <rect x="172" y="144" width="64" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="204" y="158" text-anchor="middle" class="pill">AWS IoT</text>
+  <rect x="244" y="144" width="64" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="276" y="158" text-anchor="middle" class="pill">RK3562</text>
 
-  <!-- Right Card: Local-First & AI Systems -->
-  <rect x="430.5" y="0.5" width="409" height="175" rx="8" fill="#161b22" stroke="#30363d"/>
-  <circle cx="454" cy="26" r="4" fill="#22c55e"/>
-  <text x="466" y="30" class="label">LOCAL-FIRST &amp; AI SYSTEMS</text>
-  <text x="450" y="60" class="title">Zero-Cloud Utilities &amp; Applied AI</text>
-  <text x="450" y="86" class="body">• Forward-deployed LLM &amp; agentic tooling</text>
-  <text x="450" y="108" class="body">• Zero-cloud Windows desktop &amp; WebRTC apps</text>
-  <text x="450" y="130" class="body">• Production full-stack in TypeScript &amp; Python</text>
-  <rect x="450" y="144" width="82" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="491" y="158" text-anchor="middle" class="pill">TypeScript</text>
-  <rect x="540" y="144" width="60" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="570" y="158" text-anchor="middle" class="pill">Python</text>
-  <rect x="608" y="144" width="62" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="639" y="158" text-anchor="middle" class="pill">WebRTC</text>
-  <rect x="678" y="144" width="44" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
-  <text x="700" y="158" text-anchor="middle" class="pill">LLM</text>
+  <!-- Right Card: Full-Stack, Local-First & AI -->
+  <rect x="430.5" y="0.5" width="409" height="178" rx="8" fill="#161b22" stroke="#30363d"/>
+  <circle cx="454" cy="25" r="4" fill="#22c55e"/>
+  <text x="466" y="29" class="label">FULL-STACK, LOCAL-FIRST &amp; AI</text>
+  <text x="450" y="58" class="title">Production Apps &amp; Zero-Cloud Tools</text>
+  <text x="450" y="84" class="body">• YerVar — Flutter + FastAPI + AWS Lambda/DynamoDB</text>
+  <text x="450" y="106" class="body">• GradeMyJob — MV3/MV2 extension &amp; multi-tier LLM</text>
+  <text x="450" y="128" class="body">• yiy.io — Offline-first POS (.exe, SQLite, LAN sync)</text>
+  <rect x="450" y="144" width="62" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="481" y="158" text-anchor="middle" class="pill">Flutter</text>
+  <rect x="520" y="144" width="80" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="560" y="158" text-anchor="middle" class="pill">TypeScript</text>
+  <rect x="608" y="144" width="60" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="638" y="158" text-anchor="middle" class="pill">Python</text>
+  <rect x="676" y="144" width="60" height="20" rx="4" fill="#0d1117" stroke="#30363d"/>
+  <text x="706" y="158" text-anchor="middle" class="pill">Node.js</text>
 
-  <!-- Bottom Full-Width Card: Track Record -->
-  <rect x="0.5" y="192.5" width="839" height="85" rx="8" fill="#161b22" stroke="#30363d"/>
-  <circle cx="24" cy="216" r="4" fill="#f59e0b"/>
-  <text x="36" y="220" class="label">TRACK RECORD</text>
-  <text x="20" y="245" class="body">Avionics &amp; Ops Lead at <tspan class="org">Yıldız Rocket Team</tspan> (IREC &amp; Teknofest)</text>
-  <text x="20" y="265" class="muted">Defense &amp; Aerospace Internships · <tspan class="org">Baykar</tspan> · <tspan class="org">DeltaV Space</tspan> · <tspan class="org">TÜBİTAK SAGE</tspan></text>
+  <!-- Bottom Full-Width Card: Experience & Track Record -->
+  <rect x="0.5" y="194.5" width="839" height="91" rx="8" fill="#161b22" stroke="#30363d"/>
+  <circle cx="24" cy="217" r="4" fill="#f59e0b"/>
+  <text x="36" y="221" class="label">EXPERIENCE &amp; TRACK RECORD (2022 – 2026)</text>
+  <text x="20" y="246" class="body"><tspan class="org">Embedded &amp; IoT Solutions Engineer</tspan> · Stealth Mobility Startup (US, 2023–2026)  |  <tspan class="org">Yıldız Rocket Team</tspan> · Team &amp; Avionics Lead (IREC 20,000 ft)</text>
+  <text x="20" y="268" class="muted">Internships: <tspan class="org">Baykar Technologies</tspan> · <tspan class="org">DeltaV Space</tspan> · <tspan class="org">TÜBİTAK SAGE</tspan>   |   YTU Mechatronics Engineering '25 (TÜBİTAK 2209-A)</text>
 </svg>

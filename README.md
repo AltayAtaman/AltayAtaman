@@ -7,40 +7,25 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=From%20Microcontrollers%20to%20the%20Cloud&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=Engineering%20Field-Ready%20Systems%20from%20Silicon%20to%20Cloud&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
 
 <a href="https://altayataman.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=620&lines=Mechatronics+Engineer+(YTU+'25);Bare-Metal+%26+RTOS+Firmware+(STM32+%2F+ESP32+%2F+CAN);Local-First+Systems+%26+Forward-Deployed+AI+Tooling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+IoT%2C+Embedded+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Embedded+Linux" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-altayataman.github.io-18181b?style=flat-square&logo=safari&logoColor=white)](https://altayataman.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ismailaltayataman)
-![Location](https://img.shields.io/badge/Istanbul-Turkey-18181b?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailaltayataman/?locale=en-US)
+![Location](https://img.shields.io/badge/Istanbul%2C%20Turkey-18181b?style=flat-square)
 
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Embedded &amp; Hardware</strong><br/><br/>
-      • <code>C/C++</code> · <code>STM32</code> · <code>ESP32</code> · <code>CAN Bus</code><br/>
-      • Bare-metal &amp; RTOS firmware · <code>Embedded Linux</code><br/>
-      • Telemetry: <code>MQTT</code> · <code>AWS IoT</code> · <code>Azure IoT</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Local-First &amp; AI Systems</strong><br/><br/>
-      • Forward-deployed LLM &amp; agentic tooling<br/>
-      • Zero-cloud Windows desktop &amp; WebRTC utilities<br/>
-      • Full-stack apps in <code>TypeScript</code> &amp; <code>Python</code>
-    </td>
-  </tr>
-</table>
-
-> **Track Record:** Avionics & Ops Lead at **Yıldız Rocket Team** (IREC & Teknofest) · Defense & aerospace internships at **Baykar**, **DeltaV Space**, and **TÜBİTAK SAGE**.
+<div align="center">
+  <img width="100%" src="./assets/bento-en.svg" alt="Capabilities and Experience" />
+</div>
 
 <br/>
 
@@ -48,7 +33,7 @@
 
 #### Core Stack
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,nodejs,linux,aws,azure,docker,git&theme=dark" alt="Core Stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,flutter,react,nodejs,linux,aws,azure,git&theme=dark" alt="Core Stack" />
 
 <br/><br/>
 
