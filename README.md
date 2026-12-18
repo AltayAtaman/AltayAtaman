@@ -1,42 +1,14 @@
-<details open>
-<summary><strong>TR · Türkçe</strong></summary>
-<br/>
-
 <div align="center">
 
 <a href="https://altayataman.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisi+%E2%80%94+IoT%2C+G%C3%B6m%C3%BCl%C3%BC+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+G%C3%B6m%C3%BCl%C3%BC+Linux" alt="Typing SVG TR" />
-</a>
-
-<br/><br/>
-
-<img width="100%" src="./assets/bento-tr-v2.svg" alt="Yetenekler ve Deneyim" />
-
-</div>
-
-</details>
-
-<details>
-<summary><strong>EN · English</strong></summary>
-<br/>
-
-<div align="center">
-
-<a href="https://altayataman.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+IoT%2C+Embedded+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Embedded+Linux" alt="Typing SVG EN" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+IoT%2C+Embedded+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Embedded+Linux" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <img width="100%" src="./assets/bento-en-v2.svg" alt="Capabilities and Experience" />
 
-</div>
-
-</details>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 #### Core Stack
 
