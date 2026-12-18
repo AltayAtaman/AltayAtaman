@@ -1,3 +1,10 @@
+<div align="right">
+
+![EN](https://img.shields.io/badge/EN-active-3b82f6?style=flat-square)
+[![TR](https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-18181b?style=flat-square)](./README.tr.md)
+
+</div>
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=From%20Microcontrollers%20to%20the%20Cloud&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
@@ -51,16 +58,3 @@
 <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AltayAtaman&layout=compact&hide_border=true&bg_color=00000000&title_color=ececf1&text_color=9898a6" alt="Top Languages" />
 
 </div>
-
-<br/>
-
-<details>
-<summary><strong>Türkçe</strong></summary>
-<br/>
-
-**Mekatronik Mühendisi (YTÜ '25)** — bare-metal/RTOS firmware (`C/C++`, `STM32`, `ESP32`, `CAN Bus`, `Embedded Linux`), bulut telemetrisi (`MQTT`, `AWS IoT`, `Azure IoT`) ve yapay zeka destekli yerel sistemler geliştiriyorum.
-
-- **Deneyim:** **Yıldız Roket Takımı** Aviyonik ve Operasyon Lideri (IREC & Teknofest) · **Baykar**, **DeltaV Uzay** ve **TÜBİTAK SAGE** savunma/havacılık stajları.
-- **Odak:** Kritik görev gömülü sistemleri ve sahaya yönelik yapay zeka araçları.
-
-</details>
