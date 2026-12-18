@@ -1,7 +1,7 @@
 <div align="right">
 
-![EN](https://img.shields.io/badge/EN-active-3b82f6?style=flat-square)
-[![TR](https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-18181b?style=flat-square)](./README.tr.md)
+![EN](https://img.shields.io/badge/EN-3b82f6?style=flat-square)
+[![TR](https://img.shields.io/badge/TR-18181b?style=flat-square)](./README.tr.md)
 
 </div>
 
