@@ -1,31 +1,50 @@
-<div align="right">
-
-![EN](https://img.shields.io/badge/EN-3b82f6?style=flat-square)
-[![TR](https://img.shields.io/badge/TR-18181b?style=flat-square)](./README.tr.md)
-
-</div>
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=Engineering%20Field-Ready%20Systems%20from%20Silicon%20to%20Cloud&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
-
-<a href="https://altayataman.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+IoT%2C+Embedded+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Embedded+Linux" alt="Typing SVG" />
-</a>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=IoT%2C%20Embedded%20%26%20Full-Stack%20Systems&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-altayataman.github.io-18181b?style=flat-square&logo=safari&logoColor=white)](https://altayataman.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailaltayataman/?locale=en-US)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailaltayataman/)
 ![Location](https://img.shields.io/badge/Istanbul%2C%20Turkey-18181b?style=flat-square)
 
 </div>
 
 <br/>
 
+<details open>
+<summary><strong>TR · Türkçe</strong></summary>
+<br/>
+
 <div align="center">
-  <img width="100%" src="./assets/bento-en-v2.svg" alt="Capabilities and Experience" />
+
+<a href="https://altayataman.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisi+%E2%80%94+IoT%2C+G%C3%B6m%C3%BCl%C3%BC+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+G%C3%B6m%C3%BCl%C3%BC+Linux" alt="Typing SVG TR" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="./assets/bento-tr-v2.svg" alt="Yetenekler ve Deneyim" />
+
 </div>
+
+</details>
+
+<details>
+<summary><strong>EN · English</strong></summary>
+<br/>
+
+<div align="center">
+
+<a href="https://altayataman.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+IoT%2C+Embedded+%26+Full-Stack;CAN+Bus+2.0B+%C2%B7+Fail-Safe+OTA+%C2%B7+AWS+%26+Azure+IoT;Flutter+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Embedded+Linux" alt="Typing SVG EN" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="./assets/bento-en-v2.svg" alt="Capabilities and Experience" />
+
+</div>
+
+</details>
 
 <br/>
 
