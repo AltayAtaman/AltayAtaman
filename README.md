@@ -1,15 +1,3 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=IoT%2C%20Embedded%20%26%20Full-Stack%20Systems&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-altayataman.github.io-18181b?style=flat-square&logo=safari&logoColor=white)](https://altayataman.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailaltayataman/)
-![Location](https://img.shields.io/badge/Istanbul%2C%20Turkey-18181b?style=flat-square)
-
-</div>
-
-<br/>
-
 <details open>
 <summary><strong>TR · Türkçe</strong></summary>
 <br/>
