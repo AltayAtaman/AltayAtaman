@@ -1,0 +1,56 @@
+<div align="right">
+
+![EN](https://img.shields.io/badge/EN-3b82f6?style=flat-square)
+[![TR](https://img.shields.io/badge/TR-18181b?style=flat-square)](./README.tr.md)
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e293b&height=180&section=header&text=%C4%B0smail%20Altay%20Ataman&fontSize=40&fontColor=ececf1&animation=fadeIn&fontAlignY=38&desc=From%20Microcontrollers%20to%20the%20Cloud&descAlignY=58&descSize=16&descColor=9898a6" alt="Header Banner" />
+
+<a href="https://altayataman.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=620&lines=Mechatronics+Engineer+(YTU+'25);Bare-Metal+%26+RTOS+Firmware+(STM32+%2F+ESP32+%2F+CAN);Local-First+Systems+%26+Forward-Deployed+AI+Tooling" alt="Typing SVG" />
+</a>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-altayataman.github.io-18181b?style=flat-square&logo=safari&logoColor=white)](https://altayataman.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismailaltayataman-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ismailaltayataman)
+![Location](https://img.shields.io/badge/Istanbul-Turkey-18181b?style=flat-square)
+
+</div>
+
+<br/>
+
+```toml
+[embedded_hardware]
+mcu       = ["STM32", "ESP32", "CAN Bus"]
+firmware  = ["C/C++", "Bare-metal", "RTOS", "Embedded Linux"]
+telemetry = ["MQTT", "AWS IoT", "Azure IoT"]
+
+[local_first_ai]
+focus     = ["Forward-deployed LLM & agentic tooling", "Zero-cloud desktop & WebRTC"]
+languages = ["TypeScript", "Python", "Node.js"]
+
+[track_record]
+leadership  = "Avionics & Ops Lead @ Yıldız Rocket Team (IREC & Teknofest)"
+internships = ["Baykar", "DeltaV Space", "TÜBİTAK SAGE"]
+```
+
+<br/>
+
+<div align="center">
+
+#### Core Stack
+
+<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,nodejs,linux,aws,azure,docker,git&theme=dark" alt="Core Stack" />
+
+<br/><br/>
+
+#### GitHub Activity
+
+<img height="155" src="https://streak-stats.demolab.com?user=AltayAtaman&theme=transparent&hide_border=true&ring=3b82f6&fire=60a5fa&currStreakLabel=ececf1&sideLabels=9898a6&currStreakNum=ececf1&sideNums=ececf1&dates=9898a6" alt="GitHub Streak" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AltayAtaman&layout=compact&hide_border=true&bg_color=00000000&title_color=ececf1&text_color=9898a6" alt="Top Languages" />
+
+</div>
