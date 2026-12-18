@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="286" viewBox="0 0 840 286" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="334" viewBox="0 0 840 334" fill="none">
   <defs>
     <style>
       .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; fill: #8b949e; }
       .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 600; fill: #f0f6fc; }
       .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.8px; fill: #c9d1d9; }
       .muted { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.3px; fill: #8b949e; }
+      .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #8b949e; }
       .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #c9d1d9; }
-      .org { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #f0f6fc; }
+      .org { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.8px; font-weight: 600; fill: #f0f6fc; }
     </style>
   </defs>
 
-  <!-- Left Card: Embedded & IoT Engineering -->
+  <!-- Left Card: Embedded & IoT Systems -->
   <rect x="0.5" y="0.5" width="409" height="178" rx="8" fill="#161b22" stroke="#30363d"/>
   <circle cx="24" cy="25" r="4" fill="#3b82f6"/>
   <text x="36" y="29" class="label">EMBEDDED &amp; IOT SYSTEMS</text>
@@ -45,9 +46,18 @@
   <text x="706" y="158" text-anchor="middle" class="pill">Node.js</text>
 
   <!-- Bottom Full-Width Card: Experience & Track Record -->
-  <rect x="0.5" y="194.5" width="839" height="91" rx="8" fill="#161b22" stroke="#30363d"/>
-  <circle cx="24" cy="217" r="4" fill="#f59e0b"/>
-  <text x="36" y="221" class="label">EXPERIENCE &amp; TRACK RECORD (2022 – 2026)</text>
-  <text x="20" y="246" class="body"><tspan class="org">Embedded &amp; IoT Solutions Engineer</tspan> · Stealth Mobility Startup (US, 2023–2026)  |  <tspan class="org">Yıldız Rocket Team</tspan> · Team &amp; Avionics Lead (IREC 20,000 ft)</text>
-  <text x="20" y="268" class="muted">Internships: <tspan class="org">Baykar Technologies</tspan> · <tspan class="org">DeltaV Space</tspan> · <tspan class="org">TÜBİTAK SAGE</tspan>   |   YTU Mechatronics Engineering '25 (TÜBİTAK 2209-A)</text>
+  <rect x="0.5" y="194.5" width="839" height="139" rx="8" fill="#161b22" stroke="#30363d"/>
+  <circle cx="24" cy="218" r="4" fill="#f59e0b"/>
+  <text x="36" y="222" class="label">EXPERIENCE &amp; TRACK RECORD</text>
+
+  <text x="20" y="250" class="body">• <tspan class="org">Embedded &amp; IoT Solutions Engineer</tspan> — Stealth Mobility Startup (US)</text>
+  <text x="820" y="250" text-anchor="end" class="meta">Oct 2023 – Aug 2026</text>
+
+  <text x="20" y="276" class="body">• <tspan class="org">Team &amp; Avionics Lead</tspan> — Yıldız Rocket Team (Spaceport America Cup, 20,000 ft)</text>
+  <text x="820" y="276" text-anchor="end" class="meta">IREC &amp; Teknofest</text>
+
+  <text x="20" y="302" class="body">• <tspan class="org">Internships</tspan> — Baykar Technologies · DeltaV Space · TÜBİTAK SAGE</text>
+  <text x="820" y="302" text-anchor="end" class="meta">2022 – 2023</text>
+
+  <text x="20" y="322" class="muted">B.Sc. Mechatronics Engineering, Yıldız Technical University '25 (TÜBİTAK 2209-A)</text>
 </svg>

@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/bento-en.svg" alt="Capabilities and Experience" />
+  <img width="100%" src="./assets/bento-en.svg?v=2" alt="Capabilities and Experience" />
 </div>
 
 <br/>

@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/bento-tr.svg" alt="Yetenekler ve Deneyim" />
+  <img width="100%" src="./assets/bento-tr.svg?v=2" alt="Yetenekler ve Deneyim" />
 </div>
 
 <br/>
